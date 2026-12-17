@@ -1,0 +1,9 @@
+[shell]
+date_format = "%a, %d %b %Y"
+font_family = "Noto Sans"
+
+app_icon_source = "window"
+
+[dock] 
+enabled = false
+
