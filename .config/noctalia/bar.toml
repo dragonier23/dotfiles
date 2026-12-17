@@ -2,12 +2,12 @@
 position = "left"
 margin_edge = 5
 margin_ends = 30
-thickness = 50
+thickness = 45
 start = ["session", "launcher", "workspaces"]
 center = ["active_window"]
 end    = ["tray", "notifications", "clipboard", "network", "bluetooth", "volume", "battery", "clock"]
 font_family = "Noto Sans"
-shadow = "false"
+# shadow = false
 
 [bar.default.monitor.eDP-1]
 position = "top"
@@ -23,3 +23,15 @@ show_label = false
 
 [widget.battery]
 show_label = false
+
+[widget.workspaces]
+style = "regular"
+labels_only_when_occupied = false
+occupied_color = "#00000000"
+empty_color = "#00000000"
+pill_scale = 1.0
+active_pill_size = 2.2
+inactive_pill_size = 1.0
+change_color_on_hover = true
+capsule = true                     # the subtle strip behind all workspaces
+capsule_padding = 6
